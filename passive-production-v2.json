@@ -537,9 +537,190 @@
               "maxQuantityPerCycle": 0,
               "maxQuantityInTerminal": 0,
               "quantityPerDino": 1,
-              "alternateSelectMode": 0,
-              "alternateItemsChance": 0.0,
-              "alternateItems": [],
+              "alternateSelectMode": 1,
+              "alternateItemsChance": 0.3,
+              "alternateItems": [
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_PowerfulNarcotic_Lutra_5X.PrimalItemConsumable_PowerfulNarcotic_Lutra_5X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X.PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X.PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X.PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X.PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X.PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X.PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X.PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X.PrimalItemConsumable_VeryPowerfulNarcotic_Lutra_10X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_ExtremelyPowerfulNarcotic_Lutra_15X.PrimalItemConsumable_ExtremelyPowerfulNarcotic_Lutra_15X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_ExtremelyPowerfulNarcotic_Lutra_15X.PrimalItemConsumable_ExtremelyPowerfulNarcotic_Lutra_15X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_ExtremelyPowerfulNarcotic_Lutra_15X.PrimalItemConsumable_ExtremelyPowerfulNarcotic_Lutra_15X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_ExtremelyPowerfulNarcotic_Lutra_15X.PrimalItemConsumable_ExtremelyPowerfulNarcotic_Lutra_15X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_ExperimentalNarcotic_Lutra_20X.PrimalItemConsumable_ExperimentalNarcotic_Lutra_20X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_ExperimentalNarcotic_Lutra_20X.PrimalItemConsumable_ExperimentalNarcotic_Lutra_20X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                },
+                {
+                  "bpPath": "/LutrasTranqs/Narcotic/PrimalItemConsumable_HighlyExperimentalNarcotic_Lutra_25X.PrimalItemConsumable_HighlyExperimentalNarcotic_Lutra_25X",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                }
+              ],
               "comsumesSelectMode": 0,
               "consumesItemsChance": 1.0,
               "consumesItems": [

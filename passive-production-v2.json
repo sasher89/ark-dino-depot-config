@@ -2173,7 +2173,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2192,7 +2192,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2211,7 +2211,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2230,7 +2230,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2249,7 +2249,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2268,7 +2268,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2287,7 +2287,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2306,7 +2306,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2325,7 +2325,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2344,7 +2344,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2363,7 +2363,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2382,7 +2382,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2401,7 +2401,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2420,7 +2420,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2439,7 +2439,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2458,7 +2458,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2477,7 +2477,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2496,7 +2496,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2515,7 +2515,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2534,7 +2534,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2553,7 +2553,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2572,7 +2572,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2591,7 +2591,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2610,7 +2610,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2629,7 +2629,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2648,7 +2648,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2667,7 +2667,7 @@
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone",
                   "quantityPerItem": 10,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 10,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2692,7 +2692,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2711,7 +2711,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2730,7 +2730,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2749,7 +2749,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2768,7 +2768,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2787,7 +2787,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2806,7 +2806,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2825,7 +2825,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2844,7 +2844,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2863,7 +2863,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2882,7 +2882,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2901,7 +2901,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2920,7 +2920,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2939,7 +2939,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2958,7 +2958,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2977,7 +2977,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -2996,7 +2996,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3015,7 +3015,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3034,7 +3034,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3053,7 +3053,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3072,7 +3072,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3091,7 +3091,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3110,7 +3110,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3129,7 +3129,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3148,7 +3148,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3167,7 +3167,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3186,7 +3186,7 @@
                 {
                   "bpPath": "/Game/Extinction/Dinos/Owl/Pellet/PrimalItemConsumable_OwlPellet.PrimalItemConsumable_OwlPellet",
                   "quantityPerItem": 1,
-                  "maxQuantityPerCycle": 0,
+                  "maxQuantityPerCycle": 1,
                   "maxQuantityInTerminal": 0
                 }
               ]
@@ -3216,7 +3216,7 @@
               "consumesItems": [
                 {
                   "bpPath": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_RawMeat.PrimalItemConsumable_RawMeat",
-                  "quantityPerItem": 10,
+                  "quantityPerItem": 1,
                   "maxQuantityPerCycle": 0,
                   "maxQuantityInTerminal": 0
                 }
